@@ -1,0 +1,65 @@
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="banking.controller.DashboardController"
+            prefWidth="850"
+            prefHeight="600"
+            style="-fx-background-color: #eef4f3;">
+
+    <top>
+        <HBox alignment="CENTER_LEFT"
+              spacing="15"
+              style="-fx-background-color: #087e88;">
+
+            <padding>
+                <Insets top="18" right="25" bottom="18" left="25"/>
+            </padding>
+
+            <Label text="BANKING SYSTEM"
+                   style="-fx-text-fill: white; -fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <Button text="Logout" onAction="#logout"/>
+        </HBox>
+    </top>
+
+    <center>
+        <VBox spacing="18">
+
+            <padding>
+                <Insets top="30" right="35" bottom="30" left="35"/>
+            </padding>
+
+            <Label fx:id="welcomeLabel"
+                   text="Welcome"
+                   style="-fx-font-size: 23px; -fx-font-weight: bold;"/>
+
+            <Label text="Select account"/>
+
+            <ComboBox fx:id="accountChoice" prefWidth="280"/>
+
+            <Label fx:id="accountNumberLabel"/>
+
+            <Label fx:id="balanceLabel"
+                   text="BWP 0.00"
+                   style="-fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill: #087e88;"/>
+
+            <HBox spacing="12">
+                <Button text="Deposit" onAction="#openDeposit"/>
+                <Button text="Withdraw" onAction="#openWithdrawal"/>
+                <Button text="Open account" onAction="#openAccount"/>
+                <Button text="Transaction History" onAction="#openTransactionHistory"/>
+                <Button text="Refresh" onAction="#refreshAccount"/>
+            </HBox>
+
+            <Label fx:id="messageLabel"/>
+
+        </VBox>
+    </center>
+
+</BorderPane>

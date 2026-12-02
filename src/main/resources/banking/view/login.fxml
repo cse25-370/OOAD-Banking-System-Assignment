@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?><?import javafx.scene.control.*?><?import javafx.scene.layout.*?>
+<StackPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="banking.controller.LoginController" prefWidth="650" prefHeight="600" style="-fx-background-color: #dce8e6;">
+ <children><VBox alignment="CENTER" spacing="16" maxWidth="390" style="-fx-background-color: #087e88; -fx-background-radius: 18;" StackPane.alignment="CENTER"><padding><Insets top="35" right="35" bottom="35" left="35"/></padding>
+ <Label text="WELCOME BACK" style="-fx-font-size: 25px; -fx-font-weight: bold; -fx-text-fill: white;"/><Label text="Sign in to your banking account" style="-fx-text-fill: white;"/>
+ <TextField fx:id="usernameField" promptText="Username" prefHeight="42"/><PasswordField fx:id="passwordField" promptText="Password" prefHeight="42"/>
+ <Button text="LOGIN" onAction="#handleLogin" maxWidth="Infinity" prefHeight="42" style="-fx-background-color: white; -fx-text-fill: #087e88; -fx-font-weight: bold;"/>
+ <Label fx:id="messageLabel" wrapText="true" style="-fx-text-fill: white;"/><Hyperlink text="Create an account" onAction="#openRegister" style="-fx-text-fill: white;"/>
+ </VBox></children></StackPane>

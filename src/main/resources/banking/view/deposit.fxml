@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?><?import javafx.scene.control.*?><?import javafx.scene.layout.*?>
+<StackPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="banking.controller.TransactionController" prefWidth="650" prefHeight="550" style="-fx-background-color: #dce8e6;"><children><VBox alignment="CENTER" spacing="16" maxWidth="400" style="-fx-background-color: #087e88; -fx-background-radius: 18;"><padding><Insets top="35" right="35" bottom="35" left="35"/></padding>
+ <Label text="DEPOSIT MONEY" style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: white;"/><TextField fx:id="accountNumberField" promptText="Account number"/><TextField fx:id="amountField" promptText="Amount (BWP)"/><TextField fx:id="descriptionField" promptText="Description (optional)"/><Button text="DEPOSIT NOW" onAction="#handleDeposit" maxWidth="Infinity"/><Label fx:id="messageLabel" wrapText="true" style="-fx-text-fill: white;"/><Hyperlink text="Back to dashboard" onAction="#backToDashboard" style="-fx-text-fill: white;"/>
+ </VBox></children></StackPane>

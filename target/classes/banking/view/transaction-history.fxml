@@ -1,0 +1,44 @@
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="banking.controller.TransactionHistoryController"
+            prefWidth="850" prefHeight="600"
+            style="-fx-background-color: #eef4f3;">
+
+    <top>
+        <VBox spacing="10" style="-fx-background-color: #087e88;">
+            <padding>
+                <Insets top="20" right="25" bottom="20" left="25"/>
+            </padding>
+            <Label text="TRANSACTION HISTORY"
+                   style="-fx-text-fill: white; -fx-font-size: 22px; -fx-font-weight: bold;"/>
+            <Label fx:id="accountLabel"
+                   style="-fx-text-fill: white; -fx-font-size: 14px;"/>
+        </VBox>
+    </top>
+
+    <center>
+        <VBox spacing="15">
+            <padding>
+                <Insets top="25" right="25" bottom="25" left="25"/>
+            </padding>
+
+            <TableView fx:id="transactionTable" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="idColumn" text="Transaction ID" prefWidth="110"/>
+                    <TableColumn fx:id="typeColumn" text="Type" prefWidth="110"/>
+                    <TableColumn fx:id="amountColumn" text="Amount (BWP)" prefWidth="120"/>
+                    <TableColumn fx:id="dateColumn" text="Date &amp; Time" prefWidth="170"/>
+                    <TableColumn fx:id="descriptionColumn" text="Description" prefWidth="220"/>
+                </columns>
+            </TableView>
+
+            <Label fx:id="messageLabel"/>
+            <Button text="Back to Dashboard" onAction="#backToDashboard"/>
+        </VBox>
+    </center>
+</BorderPane>
